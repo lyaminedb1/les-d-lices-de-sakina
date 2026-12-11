@@ -13,7 +13,8 @@
 | Catégorie affichée | « Salon de thé » | PagesJaunes |
 | Adresse | 11 rue de Solférino, 92100 Boulogne-Billancourt | Registre + PagesJaunes |
 | Téléphone | 07 82 49 26 44 (mobile) | PagesJaunes |
-| Horaires | Lundi au samedi, 11h–22h ; fermé le dimanche (maj 19/10/2026) | PagesJaunes |
+| Horaires | **Contradiction** : PagesJaunes indique lun.–sam. 11h–22h ; la vitrine affiche « 7/7 … h30 / 21h » (heure d'ouverture coupée sur la photo ; le site utilise 10h30 en attendant) | PagesJaunes + photo de la devanture |
+| Positionnement | « Salon de thé oriental » (enseigne) : pâtisseries orientales et cuisine maghrébine | Photo de la devanture |
 | Employeur | Oui (au moins un salarié déclaré) | Registre |
 | Dirigeant | Président de SAS (personne physique) | Registre |
 
@@ -33,8 +34,19 @@
 ## 3. Ce que je n'ai pas pu vérifier (à faire sur place ou sur ton téléphone)
 
 - **La fiche Google Maps elle-même** : Google ne se laisse pas lire automatiquement. Note, nombre d'avis, photos, menu, attributs (sur place, à emporter, livraison) : à relever toi-même. C'est la donnée la plus importante de l'audit.
-- **Ce qu'ils vendent exactement** : le NAF dit « restauration rapide », PagesJaunes dit « salon de thé ». Le nom fait penser à des pâtisseries orientales et au thé à la menthe, mais **rien ne le confirme**. Le site livré dans ce dépôt est une maquette dont la carte est **inventée et marquée « à valider »**.
+- ~~Ce qu'ils vendent exactement~~ : confirmé par les photos de la devanture (voir 3 bis).
+- L'heure d'ouverture exacte et les prix des boissons.
 - Présence sur les plateformes de livraison.
+
+## 3 bis. Relevé de la vitrine (photos du 11/12/2026)
+
+- **Identité visuelle :** vert sapin, beige, rosace en logo, motif zellige « étoile et croix », touches dorées. Le site reprend cette identité.
+- **Pâtisserie orientale :** 1,50 € la pièce, 2,70 € les 100 g.
+- **Entrées :** brick 3,50 €, batbout 3,50 €, hmiss (poivrons) 2,00 €.
+- **Sandwichs maison :** baguette karantika 5,00 € ; galettes viande hachée, poulet ou thon à 3,50 € ; paninis 4 fromages, poulet ou saumon (pas de prix affiché).
+- **Plats :** plat du jour traditionnel 10,00 €, chorba 5,00 €.
+- **Boissons :** citronnade maison, canette 33 cl, grande bouteille (2,50 €), café, thé à la menthe. Les prix sont écrits à la main et illisibles sur la photo.
+- **Incohérences à leur signaler** (c'est un argument de vente) : les horaires ne sont pas les mêmes sur PagesJaunes et en vitrine, et la carte affiche des lignes sans prix (paninis).
 
 ## 4. Diagnostic
 
