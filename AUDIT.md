@@ -13,7 +13,7 @@
 | Catégorie affichée | « Salon de thé » | PagesJaunes |
 | Adresse | 11 rue de Solférino, 92100 Boulogne-Billancourt | Registre + PagesJaunes |
 | Téléphone | 07 82 49 26 44 (mobile) | PagesJaunes |
-| Horaires | **Contradiction** : PagesJaunes indique lun.–sam. 11h–22h ; la vitrine affiche « 7/7 … h30 / 21h » (heure d'ouverture coupée sur la photo ; le site utilise 10h30 en attendant) | PagesJaunes + photo de la devanture |
+| Horaires | 7j/7, 10h30–21h (confirmé par le commerçant le 11/12/2026). PagesJaunes affiche encore lun.–sam. 11h–22h : à corriger | Commerçant + PagesJaunes |
 | Positionnement | « Salon de thé oriental » (enseigne) : pâtisseries orientales et cuisine maghrébine | Photo de la devanture |
 | Employeur | Oui (au moins un salarié déclaré) | Registre |
 | Dirigeant | Président de SAS (personne physique) | Registre |
