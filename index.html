@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Les Délices de Sakina | Salon de thé à Boulogne-Billancourt</title>
+  <meta name="description" content="Les Délices de Sakina, salon de thé au 11 rue de Solférino à Boulogne-Billancourt. Ouvert du lundi au samedi, de 11h à 22h. Sur place, à emporter et commandes pour vos événements.">
+  <meta property="og:title" content="Les Délices de Sakina | Salon de thé à Boulogne-Billancourt">
+  <meta property="og:description" content="Pâtisseries, thé et douceurs maison, 11 rue de Solférino. Du lundi au samedi, 11h–22h.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="theme-color" content="#7a2e1f">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Les Délices de Sakina",
+    "telephone": "+33782492644",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "11 rue de Solférino",
+      "postalCode": "92100",
+      "addressLocality": "Boulogne-Billancourt",
+      "addressCountry": "FR"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 48.82831, "longitude": 2.24359 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "11:00",
+      "closes": "22:00"
+    }],
+    "servesCuisine": ["Salon de thé", "Pâtisserie"],
+    "priceRange": "€"
+  }
+  </script>
+
+  <style>
+    :root {
+      --cream: #fbf5ec;
+      --sand: #f1e4d0;
+      --terracotta: #b5543b;
+      --brick: #7a2e1f;
+      --gold: #c79a4b;
+      --ink: #2b1d17;
+      --muted: #6e5a4f;
+      --radius: 18px;
+      --max: 1120px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; line-height: 1.15; margin: 0 0 .5em; }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+    /* Bandeau maquette : à retirer une fois le contenu validé */
+    .demo {
+      background: var(--ink); color: var(--sand);
+      font-size: .82rem; text-align: center; padding: 8px 16px;
+    }
+
+    /* Motif géométrique décoratif */
+    .pattern {
+      background-color: var(--brick);
+      background-image:
+        radial-gradient(circle at 0 0, transparent 22px, rgba(199,154,75,.35) 23px, rgba(199,154,75,.35) 24px, transparent 25px),
+        radial-gradient(circle at 100% 100%, transparent 22px, rgba(199,154,75,.35) 23px, rgba(199,154,75,.35) 24px, transparent 25px),
+        radial-gradient(circle at 100% 0, transparent 22px, rgba(199,154,75,.35) 23px, rgba(199,154,75,.35) 24px, transparent 25px),
+        radial-gradient(circle at 0 100%, transparent 22px, rgba(199,154,75,.35) 23px, rgba(199,154,75,.35) 24px, transparent 25px);
+      background-size: 48px 48px;
+    }
+
+    /* En-tête */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(251,245,236,.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(122,46,31,.12);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-family: "Fraunces", serif; font-weight: 700; font-size: 1.25rem; color: var(--brick); text-decoration: none; }
+    .logo span { color: var(--gold); }
+    .nav ul { display: flex; gap: 28px; list-style: none; margin: 0; padding: 0; }
+    .nav ul a { text-decoration: none; font-weight: 500; font-size: .95rem; color: var(--muted); }
+    .nav ul a:hover { color: var(--brick); }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 24px; border-radius: 999px;
+      font-weight: 600; text-decoration: none; font-size: .95rem;
+      transition: transform .15s ease, background .15s ease;
+    }
+    .btn:active { transform: scale(.97); }
+    .btn-primary { background: var(--terracotta); color: #fff; }
+    .btn-primary:hover { background: var(--brick); }
+    .btn-ghost { border: 1.5px solid var(--brick); color: var(--brick); }
+    .btn-ghost:hover { background: var(--brick); color: #fff; }
+    .btn-small { padding: 9px 18px; font-size: .88rem; }
+
+    /* Accueil */
+    .hero { padding: 80px 0 96px; }
+    .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 600; color: var(--terracotta); margin-bottom: 18px; }
+    .hero h1 { font-size: clamp(2.6rem, 5.5vw, 4.4rem); color: var(--brick); font-weight: 600; }
+    .hero h1 em { color: var(--gold); font-style: italic; }
+    .hero p.lead { font-size: 1.15rem; color: var(--muted); max-width: 32em; margin: 0 0 32px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-meta { margin-top: 36px; display: flex; gap: 28px; flex-wrap: wrap; font-size: .92rem; color: var(--muted); }
+    .hero-meta strong { display: block; color: var(--ink); font-size: 1rem; }
+    .open-badge { display: inline-flex; align-items: center; gap: 8px; }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #9a9a9a; }
+    .dot.open { background: #3f9b5a; box-shadow: 0 0 0 4px rgba(63,155,90,.18); }
+
+    .hero-visual {
+      aspect-ratio: 4 / 5; border-radius: 200px 200px var(--radius) var(--radius);
+      position: relative; overflow: hidden;
+      box-shadow: 0 30px 60px -20px rgba(122,46,31,.45);
+    }
+    .hero-visual .label {
+      position: absolute; left: 20px; right: 20px; bottom: 20px;
+      background: var(--cream); border-radius: 12px; padding: 16px 18px;
+      font-size: .9rem; color: var(--muted);
+    }
+    .hero-visual .label strong { color: var(--brick); font-family: "Fraunces", serif; font-size: 1.1rem; display: block; }
+
+    section { padding: 88px 0; }
+    .section-head { text-align: center; max-width: 620px; margin: 0 auto 52px; }
+    .section-head h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); color: var(--brick); }
+    .section-head p { color: var(--muted); margin: 0; }
+
+    /* Atouts */
+    .about { background: var(--sand); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .feature { background: var(--cream); padding: 32px 28px; border-radius: var(--radius); }
+    .feature .icon {
+      width: 48px; height: 48px; border-radius: 14px; background: var(--brick); color: var(--gold);
+      display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 18px;
+    }
+    .feature h3 { font-size: 1.3rem; }
+    .feature p { color: var(--muted); margin: 0; }
+
+    /* Carte */
+    .todo { display: inline-block; background: #fff3cd; color: #7a5a00; font-size: .75rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; margin-bottom: 14px; }
+    .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    .menu-card { background: #fff; border: 1px solid rgba(122,46,31,.1); border-radius: var(--radius); padding: 32px; }
+    .menu-card h3 { font-size: 1.5rem; color: var(--brick); display: flex; align-items: center; gap: 12px; }
+    .menu-card h3::after { content: ""; flex: 1; height: 1px; background: rgba(199,154,75,.5); }
+    .menu-item { display: flex; align-items: baseline; gap: 10px; padding: 11px 0; }
+    .menu-item .name { font-weight: 600; }
+    .menu-item .desc { display: block; font-weight: 400; font-size: .88rem; color: var(--muted); }
+    .menu-item .leader { flex: 1; border-bottom: 1px dotted rgba(110,90,79,.4); transform: translateY(-4px); }
+    .menu-item .price { font-family: "Fraunces", serif; font-weight: 600; color: var(--terracotta); }
+
+    /* Commandes */
+    .orders { color: var(--cream); }
+    .orders-inner {
+      background: rgba(43,29,23,.82); border-radius: var(--radius);
+      padding: 56px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center;
+    }
+    .orders h2 { color: #fff; font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+    .orders p { color: var(--sand); }
+    .orders ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 10px; }
+    .orders li::before { content: "✦"; color: var(--gold); margin-right: 10px; }
+    .orders .btn-primary { background: var(--gold); color: var(--ink); }
+    .orders .btn-primary:hover { background: #fff; }
+    .orders-cta { text-align: center; }
+    .orders-cta .phone { font-family: "Fraunces", serif; font-size: 2rem; color: #fff; display: block; margin: 8px 0 20px; text-decoration: none; }
+
+    /* Infos pratiques */
+    .info-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 32px; align-items: stretch; }
+    .info-card { background: #fff; border-radius: var(--radius); padding: 36px; border: 1px solid rgba(122,46,31,.1); }
+    .info-card h3 { color: var(--brick); font-size: 1.35rem; margin-top: 28px; }
+    .info-card h3:first-child { margin-top: 0; }
+    .hours { width: 100%; border-collapse: collapse; }
+    .hours td { padding: 7px 0; border-bottom: 1px solid var(--sand); }
+    .hours td:last-child { text-align: right; font-weight: 500; }
+    .hours tr.today td { color: var(--terracotta); font-weight: 600; }
+    .map { border-radius: var(--radius); overflow: hidden; min-height: 380px; border: 1px solid rgba(122,46,31,.1); }
+    .map iframe { width: 100%; height: 100%; min-height: 380px; border: 0; display: block; }
+
+    /* Avis */
+    .reviews { background: var(--sand); text-align: center; }
+    .reviews p { color: var(--muted); max-width: 520px; margin: 0 auto 28px; }
+
+    footer { background: var(--ink); color: var(--sand); padding: 48px 0 32px; font-size: .9rem; }
+    .foot { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+    footer .logo { color: #fff; }
+    footer a { color: var(--sand); }
+    .legal { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(241,228,208,.15); font-size: .8rem; opacity: .7; }
+
+    /* Bouton d'appel fixe sur mobile */
+    .call-fab { display: none; }
+
+    @media (max-width: 860px) {
+      .nav ul { display: none; }
+      .hero { padding: 48px 0 64px; }
+      .hero-grid, .info-grid, .orders-inner { grid-template-columns: 1fr; }
+      .hero-visual { max-width: 380px; margin: 0 auto; width: 100%; }
+      .features, .menu-grid { grid-template-columns: 1fr; }
+      .orders-inner { padding: 36px 24px; }
+      section { padding: 64px 0; }
+      .call-fab {
+        display: flex; position: fixed; bottom: 16px; left: 16px; right: 16px; z-index: 20;
+        justify-content: center; box-shadow: 0 12px 30px -8px rgba(122,46,31,.6);
+      }
+      footer { padding-bottom: 96px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
+</head>
+<body>
+
+  <div class="demo" role="note">Maquette de présentation : la carte, les prix et les textes sont des exemples à valider avec Les Délices de Sakina.</div>
+
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#">Les Délices <span>de</span> Sakina</a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="#maison">La maison</a></li>
+          <li><a href="#carte">La carte</a></li>
+          <li><a href="#commandes">Commandes</a></li>
+          <li><a href="#infos">Horaires & accès</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-small" href="tel:+33782492644">Appeler</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Salon de thé · Boulogne-Billancourt</p>
+          <h1>Le goût du fait maison, <em>servi avec le thé.</em></h1>
+          <p class="lead">Pâtisseries, douceurs et thé à la menthe, à déguster sur place ou à emporter, au cœur de Boulogne, rue de Solférino.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#carte">Voir la carte</a>
+            <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=11+rue+de+Solf%C3%A9rino+92100+Boulogne-Billancourt" target="_blank" rel="noopener">Itinéraire</a>
+          </div>
+          <div class="hero-meta">
+            <div><span class="open-badge"><span class="dot" id="open-dot"></span><strong id="open-status">Lun.–sam. · 11h–22h</strong></span><span style="display:block">Fermé le dimanche</span></div>
+            <div><strong>11 rue de Solférino</strong>92100 Boulogne-Billancourt</div>
+          </div>
+        </div>
+        <div class="hero-visual pattern" role="img" aria-label="Emplacement réservé pour une photo de la vitrine">
+          <div class="label"><strong>Votre plus belle photo ici</strong>La vitrine, un plateau de pâtisseries ou un verre de thé fumant.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="maison">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="todo">Texte à personnaliser</span>
+          <h2>Une adresse de quartier, une recette de famille</h2>
+          <p>Ici, on raconte l'histoire de Sakina et de ses recettes : d'où elles viennent, comment elles sont préparées, et ce qui rend la maison unique.</p>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <div class="icon" aria-hidden="true">✦</div>
+            <h3>Fait maison</h3>
+            <p>Des pâtisseries préparées chaque jour, avec des ingrédients choisis.</p>
+          </div>
+          <div class="feature">
+            <div class="icon" aria-hidden="true">☕</div>
+            <h3>Sur place ou à emporter</h3>
+            <p>Une pause gourmande en salle, ou une boîte de douceurs à partager.</p>
+          </div>
+          <div class="feature">
+            <div class="icon" aria-hidden="true">🕚</div>
+            <h3>De 11h à 22h</h3>
+            <p>Du déjeuner au dessert du soir, six jours sur sept.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="carte">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="todo">Carte et prix d'exemple, à remplacer</span>
+          <h2>La carte</h2>
+          <p>Une sélection de nos douceurs et boissons. Demandez au comptoir les créations du jour.</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card">
+            <h3>Pâtisseries</h3>
+            <div class="menu-item"><span class="name">Cornes de gazelle<span class="desc">Amande, fleur d'oranger</span></span><span class="leader"></span><span class="price">2,00 €</span></div>
+            <div class="menu-item"><span class="name">Baklava<span class="desc">Pistache, miel</span></span><span class="leader"></span><span class="price">2,00 €</span></div>
+            <div class="menu-item"><span class="name">Makrout<span class="desc">Semoule, datte</span></span><span class="leader"></span><span class="price">1,50 €</span></div>
+            <div class="menu-item"><span class="name">Assortiment<span class="desc">Boîte de 12 pièces</span></span><span class="leader"></span><span class="price">20,00 €</span></div>
+          </div>
+          <div class="menu-card">
+            <h3>Boissons</h3>
+            <div class="menu-item"><span class="name">Thé à la menthe<span class="desc">Verre ou théière</span></span><span class="leader"></span><span class="price">2,50 €</span></div>
+            <div class="menu-item"><span class="name">Café, expresso<span class="desc">Allongé ou serré</span></span><span class="leader"></span><span class="price">2,00 €</span></div>
+            <div class="menu-item"><span class="name">Jus frais<span class="desc">Selon la saison</span></span><span class="leader"></span><span class="price">4,50 €</span></div>
+            <div class="menu-item"><span class="name">Formule goûter<span class="desc">Thé + 2 pâtisseries</span></span><span class="leader"></span><span class="price">6,00 €</span></div>
+          </div>
+          <div class="menu-card">
+            <h3>Salé</h3>
+            <div class="menu-item"><span class="name">Msemen garni<span class="desc">Viande hachée ou fromage</span></span><span class="leader"></span><span class="price">4,50 €</span></div>
+            <div class="menu-item"><span class="name">Bourek<span class="desc">Pièce</span></span><span class="leader"></span><span class="price">2,50 €</span></div>
+            <div class="menu-item"><span class="name">Formule midi<span class="desc">Plat + boisson + douceur</span></span><span class="leader"></span><span class="price">11,90 €</span></div>
+          </div>
+          <div class="menu-card">
+            <h3>Crêpes & desserts</h3>
+            <div class="menu-item"><span class="name">Crêpe au miel<span class="desc">Ou chocolat</span></span><span class="leader"></span><span class="price">4,00 €</span></div>
+            <div class="menu-item"><span class="name">Gâteau du jour<span class="desc">La part</span></span><span class="leader"></span><span class="price">4,50 €</span></div>
+            <div class="menu-item"><span class="name">Coupe de saison<span class="desc">Fruits frais</span></span><span class="leader"></span><span class="price">5,50 €</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="orders pattern" id="commandes">
+      <div class="wrap">
+        <div class="orders-inner">
+          <div>
+            <h2>Vos fêtes, nos plateaux</h2>
+            <p>Anniversaires, mariages, Aïd, Ramadan, réunions de bureau : commandez vos plateaux de pâtisseries à l'avance.</p>
+            <ul>
+              <li>Plateaux sur mesure, de 20 à 200 pièces</li>
+              <li>Boîtes cadeaux</li>
+              <li>À commander 48h à l'avance</li>
+            </ul>
+          </div>
+          <div class="orders-cta">
+            <p>Pour commander, appelez-nous :</p>
+            <a class="phone" href="tel:+33782492644">07 82 49 26 44</a>
+            <a class="btn btn-primary" href="tel:+33782492644">Appeler la boutique</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Horaires & accès</h2>
+          <p>À environ 8 minutes à pied du métro Marcel Sembat (ligne 9).</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Horaires</h3>
+            <table class="hours" aria-label="Horaires d'ouverture">
+              <tbody>
+                <tr data-day="1"><td>Lundi</td><td>11h – 22h</td></tr>
+                <tr data-day="2"><td>Mardi</td><td>11h – 22h</td></tr>
+                <tr data-day="3"><td>Mercredi</td><td>11h – 22h</td></tr>
+                <tr data-day="4"><td>Jeudi</td><td>11h – 22h</td></tr>
+                <tr data-day="5"><td>Vendredi</td><td>11h – 22h</td></tr>
+                <tr data-day="6"><td>Samedi</td><td>11h – 22h</td></tr>
+                <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
+              </tbody>
+            </table>
+            <h3>Adresse</h3>
+            <p>11 rue de Solférino<br>92100 Boulogne-Billancourt</p>
+            <h3>Téléphone</h3>
+            <p><a href="tel:+33782492644">07 82 49 26 44</a></p>
+          </div>
+          <div class="map">
+            <iframe title="Plan d'accès : 11 rue de Solférino, Boulogne-Billancourt"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=2.2386%2C48.8258%2C2.2486%2C48.8308&amp;layer=mapnik&amp;marker=48.82831%2C2.24359"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="wrap">
+        <h2 style="color:var(--brick);font-size:clamp(1.8rem,3.2vw,2.4rem)">Vous êtes passés nous voir ?</h2>
+        <p>Votre avis aide le quartier à nous découvrir. Merci de prendre une minute pour le partager sur Google.</p>
+        <!-- Remplacer par le lien d'avis direct de la fiche Google Business (g.page/r/...) -->
+        <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Les+d%C3%A9lices+de+Sakina+11+rue+de+Solf%C3%A9rino+Boulogne-Billancourt" target="_blank" rel="noopener">Laisser un avis sur Google</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a class="logo" href="#">Les Délices de Sakina</a>
+          <p>Salon de thé · 11 rue de Solférino, 92100 Boulogne-Billancourt</p>
+        </div>
+        <div>
+          <p>Lun.–sam. : 11h–22h<br>Dimanche : fermé</p>
+        </div>
+        <div>
+          <p><a href="tel:+33782492644">07 82 49 26 44</a></p>
+        </div>
+      </div>
+      <div class="legal">
+        © <span id="year">2026</span> Délices de Sakina SAS · SIREN 100 863 430 · Mentions légales : directeur de publication et hébergeur à compléter.
+      </div>
+    </div>
+  </footer>
+
+  <a class="btn btn-primary call-fab" href="tel:+33782492644">Appeler · 07 82 49 26 44</a>
+
+  <script>
+    // Statut « ouvert / fermé » selon l'heure de Paris
+    (function () {
+      var parts = new Intl.DateTimeFormat('fr-FR', {
+        timeZone: 'Europe/Paris', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23'
+      }).formatToParts(new Date());
+      var get = function (t) { return (parts.find(function (p) { return p.type === t; }) || {}).value; };
+      var days = { 'dim.': 0, 'lun.': 1, 'mar.': 2, 'mer.': 3, 'jeu.': 4, 'ven.': 5, 'sam.': 6 };
+      var day = days[get('weekday')];
+      var minutes = parseInt(get('hour'), 10) * 60 + parseInt(get('minute'), 10);
+      var open = day !== 0 && minutes >= 660 && minutes < 1320;
+      document.getElementById('open-dot').classList.toggle('open', open);
+      document.getElementById('open-status').textContent = open ? 'Ouvert maintenant · jusqu’à 22h' : 'Fermé · lun.–sam. 11h–22h';
+      var row = document.querySelector('.hours tr[data-day="' + day + '"]');
+      if (row) row.classList.add('today');
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
